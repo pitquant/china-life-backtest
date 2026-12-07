@@ -1,0 +1,7 @@
+{
+  "name": "@pitquant/china-life-backtest-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive web book & life backtest dashboard reading directly from ../../data."
+}

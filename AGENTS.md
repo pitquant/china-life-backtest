@@ -1,9 +1,9 @@
-# 《中国人生回测指南（1978–2026）》写作与数据宪法（AGENTS.md / CLAUDE.md）
+# 《中国人生回测指南（1978–2026）》写作与工程宪法（AGENTS.md / CLAUDE.md）
 
-本文件适用于所有参与本仓库（及配套 Web / Game 下游仓）编写、数据核查、审稿与开发的 Agent（Gemini / Claude / Codex）与贡献者。开工前必读，写完必自查。
+本文件适用于所有参与本 Monorepo（书库 `book/`、`profiles/`、真相源 `data/`、交互网页 `apps/web/` 与 AI 游戏 `apps/game/`）编写、数据核查、审稿与开发的 Agent 与贡献者。开工前必读，写完必自查。
 
-> **多仓定位**：本仓库 `pitquant/china-life-backtest` 是 **开源书 + 全系列唯一历史数据真相源（SSOT）**。下游仓 `pitquant/china-life-backtest-web` 与 `pitquant/china-life-backtest-game` 只读消费本仓 `data/`，详见 [ARCHITECTURE.md](ARCHITECTURE.md)。
-> **一稿双口径**：GitHub 开源原版保留原汁原味的硬核类比（如「币安合约」）；面向国内社媒分发版本统一替换为「炒股设止损」等合规表达。
+> **Monorepo 单一真相源**：历史年薪、房价倍数、电梯窗口与人物轨迹唯一维护在 `data/`；`apps/web/` 与 `apps/game/` 直接读取 `../../data/`，绝不硬编码历史统计数，详见 [ARCHITECTURE.md](ARCHITECTURE.md)。
+> **一稿双口径**：GitHub 开源原版保留原汁原味的硬核类比（如「币安合约」）；面向国内社媒分发版本及游戏国内开关统一替换为「炒股设止损」等合规表达。
 
 ---
 

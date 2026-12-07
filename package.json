@@ -1,0 +1,10 @@
+{
+  "name": "@pitquant/china-life-backtest",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "《中国人生回测指南（1978–2026）》Monorepo：开源书 + 唯一历史数据真相源 + 交互网页 + 纯 AI 策略游戏。",
+  "workspaces": [
+    "apps/*"
+  ]
+}

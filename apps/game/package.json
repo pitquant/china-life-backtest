@@ -1,0 +1,7 @@
+{
+  "name": "@pitquant/china-life-backtest-game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-native turn-based Roguelike life backtest game (1978-2026) reading directly from ../../data."
+}
