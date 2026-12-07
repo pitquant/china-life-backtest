@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pitquant.dev/schemas/china-life-backtest/profile.schema.json",
+  "title": "AnonymousLifeProfile",
+  "description": "Point-in-time life backtest trajectory with bifurcation branches and spoiler reveal.",
+  "type": "object",
+  "required": [
+    "id",
+    "birthYear",
+    "codename",
+    "archetype",
+    "startFloor",
+    "peakFloor",
+    "currentFloor",
+    "timeline",
+    "bifurcationBranches",
+    "reveal",
+    "verified"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^P[0-9]{3}$" },
+    "birthYear": { "type": "integer" },
+    "codename": { "type": "string" },
+    "archetype": {
+      "type": "string",
+      "enum": ["tycoon", "ordinary_winner", "lucky_mediocre", "high_point_crash", "bifurcation_twin"]
+    },
+    "startFloor": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "peakFloor": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "currentFloor": { "type": "integer", "minimum": -50, "maximum": 100 },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["year", "age", "floor", "eventTitle", "elevatorId", "summary"],
+        "properties": {
+          "year": { "type": "integer" },
+          "age": { "type": "integer" },
+          "floor": { "type": "integer" },
+          "eventTitle": { "type": "string" },
+          "elevatorId": { "type": ["string", "null"] },
+          "summary": { "type": "string" }
+        }
+      }
+    },
+    "bifurcationBranches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["branchName", "divergeYear", "description", "points"],
+        "properties": {
+          "branchName": { "type": "string" },
+          "divergeYear": { "type": "integer" },
+          "description": { "type": "string" },
+          "points": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["year", "floor"],
+              "properties": {
+                "year": { "type": "integer" },
+                "floor": { "type": "integer" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "reveal": {
+      "type": "object",
+      "required": ["isRealPublicPerson", "displayName", "status2026", "takeaway"],
+      "properties": {
+        "isRealPublicPerson": { "type": "boolean" },
+        "displayName": { "type": "string" },
+        "status2026": { "type": "string" },
+        "takeaway": { "type": "string" }
+      }
+    },
+    "verified": { "type": "boolean" }
+  }
+}

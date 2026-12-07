@@ -1,0 +1,14 @@
+{
+  "datasetVersion": "0.1.0-seed",
+  "note": "Macro benchmark anchor years for PIT wage-multiple normalization and asset counterfactuals. All figures marked verified=false must be audited against National Bureau of Statistics primary bulletins in Phase 1.",
+  "annualBenchmarks": [
+    { "year": 1988, "urbanAvgWageCny": 1747, "privateAvgWageCny": null, "note": "价格双轨制与早期旧改起点", "verified": false },
+    { "year": 1990, "urbanAvgWageCny": 2140, "privateAvgWageCny": null, "note": "中专与高校包分配黄金期", "verified": false },
+    { "year": 1998, "urbanAvgWageCny": 7479, "privateAvgWageCny": null, "note": "房改元年，取消福利分房", "verified": false },
+    { "year": 2005, "urbanAvgWageCny": 18364, "privateAvgWageCny": null, "note": "淘宝草根开店元年窗口", "verified": false },
+    { "year": 2013, "urbanAvgWageCny": 51483, "privateAvgWageCny": 32706, "note": "高校计算机编制仍宽松、移动互联网起飞前夜", "verified": false },
+    { "year": 2015, "urbanAvgWageCny": 62029, "privateAvgWageCny": 39589, "note": "棚改货币化启动、大专培训转码黄金期", "verified": false },
+    { "year": 2021, "urbanAvgWageCny": 106837, "privateAvgWageCny": 62884, "note": "楼市与互联网/教培历史大顶分水岭", "verified": false },
+    { "year": 2025, "urbanAvgWageCny": null, "privateAvgWageCny": null, "note": "AI Agent 超级个体与窄门电梯观察窗口", "verified": false }
+  ]
+}

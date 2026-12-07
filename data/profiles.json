@@ -1,0 +1,101 @@
+{
+  "datasetVersion": "0.1.0-seed",
+  "note": "Seed anonymous profiles powering the interactive Web chart and Game scenario library.",
+  "profiles": [
+    {
+      "id": "P001",
+      "birthYear": 1954,
+      "codename": "1954 年生 · 东北某市体系内起步",
+      "archetype": "tycoon",
+      "startFloor": 12,
+      "peakFloor": 100,
+      "currentFloor": 62,
+      "timeline": [
+        { "year": 1986, "age": 32, "floor": 12, "eventTitle": "进入北方某沿海城市基层机关", "elevatorId": null, "summary": "无商业本金，积累体系信用与城建人脉接口" },
+        { "year": 1988, "age": 34, "floor": 45, "eventTitle": "0元接手负债149万区属旧改公司", "elevatorId": "E15", "summary": "拿下旧城改造立项，首个项目盈利近千万" },
+        { "year": 1992, "age": 38, "floor": 65, "eventTitle": "首批股份制改制试点确权", "elevatorId": "E15", "summary": "从体系管理者转变为现代企业掌舵人" },
+        { "year": 2015, "age": 61, "floor": 100, "eventTitle": "商业地产登顶历史大顶", "elevatorId": null, "summary": "登顶亚洲首富，坐到整栋楼100F" },
+        { "year": 2017, "age": 63, "floor": 82, "eventTitle": "断臂求生甩卖文旅酒店", "elevatorId": null, "summary": "比全行业早4年踩急刹车，避免2021瞬间归零" },
+        { "year": 2026, "age": 72, "floor": 62, "eventTitle": "主电梯断电后的持续退守", "elevatorId": null, "summary": "陆续出让核心广场股权化解对赌与存量债" }
+      ],
+      "bifurcationBranches": [
+        {
+          "branchName": "1988 留在区机关不下海",
+          "divergeYear": 1988,
+          "description": "稳步晋升至地方处局级退休，零债务焦虑但无百亿帝国",
+          "points": [
+            { "year": 1988, "floor": 14 },
+            { "year": 2000, "floor": 35 },
+            { "year": 2015, "floor": 48 },
+            { "year": 2026, "floor": 48 }
+          ]
+        },
+        {
+          "branchName": "2017 不割肉继续加杠杆硬赌（同行对照）",
+          "divergeYear": 2017,
+          "description": "2021年主电梯彻底断电，垂直坠入万亿违约地下室",
+          "points": [
+            { "year": 2017, "floor": 98 },
+            { "year": 2020, "floor": 95 },
+            { "year": 2022, "floor": 5 },
+            { "year": 2026, "floor": -30 }
+          ]
+        }
+      ],
+      "reveal": {
+        "isRealPublicPerson": true,
+        "displayName": "王健林（万达集团创始人）",
+        "status2026": "过去数年持续出让数十座核心商业广场控制权与战投重整，已告别扩张周期",
+        "takeaway": "第一张门票靠体系信用而非普通人能复制的胆量；即便最早踩急刹车，也赢不了主电梯断电的周期。"
+      },
+      "verified": false
+    },
+    {
+      "id": "P003",
+      "birthYear": 1989,
+      "codename": "1989 年生 · 十年前进不了大厂的计算机毕业生",
+      "archetype": "lucky_mediocre",
+      "startFloor": 18,
+      "peakFloor": 52,
+      "currentFloor": 52,
+      "timeline": [
+        { "year": 2013, "age": 24, "floor": 18, "eventTitle": "面大厂连挂，被迫留校/进双非学院吃编", "elevatorId": "E09", "summary": "前五年月薪只有大厂同学三分之一，同学群最没存在感" },
+        { "year": 2017, "age": 28, "floor": 34, "eventTitle": "靠高公积金低位买入学区房", "elevatorId": "E09", "summary": "工作压强极低，平稳按年限评职称" },
+        { "year": 2023, "age": 34, "floor": 48, "eventTitle": "高校编制全面焊死，进入稀缺护城河", "elevatorId": "E09", "summary": "外头博士卷破头都进不来，早年入编者身份飙升" },
+        { "year": 2026, "age": 37, "floor": 52, "eventTitle": "升任副教授/教研室中层，走进你的生活", "elevatorId": "E09", "summary": "手握毕业签字与实习审批权，卡住能力远强于当年自己的年轻人" }
+      ],
+      "bifurcationBranches": [
+        {
+          "branchName": "当年卷王同学（一念成神：2014进大厂+2020买纳指黄金）",
+          "divergeYear": 2013,
+          "description": "攒下第一桶金后换乘全球硬资产，零负债提前退休",
+          "points": [
+            { "year": 2013, "floor": 25 },
+            { "year": 2018, "floor": 55 },
+            { "year": 2021, "floor": 68 },
+            { "year": 2026, "floor": 85 }
+          ]
+        },
+        {
+          "branchName": "当年卷王同学（一念成魔：2014进二线厂+2021高位买房+2024被裁）",
+          "divergeYear": 2013,
+          "description": "把第一部电梯的全部战利品押进断电楼市，35岁遭遇双重打击",
+          "points": [
+            { "year": 2013, "floor": 25 },
+            { "year": 2018, "floor": 52 },
+            { "year": 2021, "floor": 56 },
+            { "year": 2024, "floor": 18 },
+            { "year": 2026, "floor": 12 }
+          ]
+        }
+      ],
+      "reveal": {
+        "isRealPublicPerson": false,
+        "displayName": "匿名群体切片：十年前被市场淘汰、却踩中高校编制电梯的计算机老师",
+        "status2026": "终身编制、零35岁危机，掌握对当代大学生的考核与实习放行权",
+        "takeaway": "这不是个人能力的胜负，而是他当年一脚踩空掉进了后来门焊死的终身电梯。"
+      },
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "datasetVersion": "0.1.0-seed",
+  "note": "Seed dataset defining the shared contract for Book, Web, and Game. Entries marked verified=false await Phase 1 primary-source statistical audit.",
+  "elevators": [
+    {
+      "id": "E05",
+      "code": "vocational-job-assignment-1977-1995",
+      "title": "中专/全日制高校包分配 + 末班福利分房",
+      "volume": 2,
+      "category": "meritocracy",
+      "window": { "openYear": 1977, "narrowYear": 1995, "closeYear": 1998 },
+      "status": "closed",
+      "startupCapital": {
+        "cnyMin": 0,
+        "cnyMax": 500,
+        "referenceYear": 1990,
+        "annualWageMultipleMin": 0,
+        "annualWageMultipleMax": 0.25,
+        "note": "公费上学+补助，几乎零启动资金；1990年全国城镇职工年均工资待核查统计公报补齐"
+      },
+      "tickets": {
+        "capital": 0,
+        "education": 4,
+        "guanxi": 0,
+        "crashRisk": 1,
+        "stopLossDifficulty": "years"
+      },
+      "attribution": {
+        "alphaSharePct": 25,
+        "betaSharePct": 75,
+        "note": "1990年前靠纯分数考出农门是真本事，但后续三十年衣食无忧的底盘来自包分配与98末班福利房"
+      },
+      "bifurcations": [
+        {
+          "branchId": "A",
+          "label": "1990 考上中专提前四年入编",
+          "choiceYear": 1990,
+          "outcomeSummary": "20岁端铁饭碗，精准赶上1998末班福利分房，无30年房贷",
+          "floorDelta": 40
+        },
+        {
+          "branchId": "B",
+          "label": "硬读高中复读撞上1999扩招并轨",
+          "choiceYear": 1990,
+          "outcomeSummary": "晚毕业4-5年且取消包分配，被迫自谋职业高价买商品房",
+          "floorDelta": 12
+        }
+      ],
+      "plainSummary": "零关系零本金的寒门超级批发货梯，1998年房改与1999年扩招后永久停运。",
+      "evidenceLevel": "B",
+      "verified": false,
+      "sources": ["[待核实] 国家统计局1990年国民经济和社会发展统计公报", "[待核实] 国发〔1998〕23号文件"]
+    },
+    {
+      "id": "E07",
+      "code": "mobile-internet-coding-bootcamp-2014-2018",
+      "title": "移动互联网写代码（含大专/双非培训4个月转码进大厂）",
+      "volume": 2,
+      "category": "meritocracy",
+      "window": { "openYear": 2014, "narrowYear": 2019, "closeYear": 2022 },
+      "status": "closed",
+      "startupCapital": {
+        "cnyMin": 25000,
+        "cnyMax": 40000,
+        "referenceYear": 2015,
+        "annualWageMultipleMin": 0.63,
+        "annualWageMultipleMax": 1.01,
+        "note": "笔记本5k + 培训费1.5-2w + 半年生活费；参考2015年城镇私营单位年均工资39,589元"
+      },
+      "tickets": {
+        "capital": 1,
+        "education": 1,
+        "guanxi": 0,
+        "crashRisk": 2,
+        "stopLossDifficulty": "months"
+      },
+      "attribution": {
+        "alphaSharePct": 30,
+        "betaSharePct": 70,
+        "note": "敢脱产转行与吃苦入门是Alpha，互联网资本狂潮拉高起薪是核心Beta"
+      },
+      "bifurcations": [
+        {
+          "branchId": "GOD",
+          "label": "一念成神：2015上车攒100万，2020买纳指/黄金+租房",
+          "choiceYear": 2020,
+          "outcomeSummary": "资产复利翻倍，零负债，即便35岁被优化也能提前退休",
+          "floorDelta": 55
+        },
+        {
+          "branchId": "DEMON",
+          "label": "一念成魔：2015上车攒150万，2021全仓加杠杆高位买房",
+          "choiceYear": 2021,
+          "outcomeSummary": "房价回撤叠加35岁裁员，首付归零且背25年房贷",
+          "floorDelta": -25
+        },
+        {
+          "branchId": "LATE",
+          "label": "晚6年上车：2021花同样2万元培训转码",
+          "choiceYear": 2021,
+          "outcomeSummary": "撞上大厂缩招与AI替代初级CRUD，连面试门都摸不到",
+          "floorDelta": -5
+        }
+      ],
+      "plainSummary": "普通人最后一部不看爹、不卡985的批发货梯，但第一部电梯赚的钱很容易在2021年二次换乘时一把吐光。",
+      "evidenceLevel": "B",
+      "verified": false,
+      "sources": ["[待核实] 国家统计局2015年城镇私营单位就业人员年平均工资公告"]
+    },
+    {
+      "id": "E09",
+      "code": "cs-university-tenure-lucky-mediocre-2010-2016",
+      "title": "能力进不了大厂被迫留校读博/进双非高校吃计算机编制",
+      "volume": 3,
+      "category": "lucky_mediocre",
+      "window": { "openYear": 2010, "narrowYear": 2018, "closeYear": 2021 },
+      "status": "closed",
+      "startupCapital": {
+        "cnyMin": 0,
+        "cnyMax": 10000,
+        "referenceYear": 2013,
+        "annualWageMultipleMin": 0,
+        "annualWageMultipleMax": 0.3,
+        "note": "几乎零本金，核心代价是忍受前五年远低于大厂同学的低月薪"
+      },
+      "tickets": {
+        "capital": 1,
+        "education": 3,
+        "guanxi": 2,
+        "crashRisk": 1,
+        "stopLossDifficulty": "years"
+      },
+      "attribution": {
+        "alphaSharePct": -10,
+        "betaSharePct": 110,
+        "note": "当年工程能力被大厂淘汰才走这条路，但十年后高校编制彻底焊死，使其获得终身红利与话语权"
+      },
+      "bifurcations": [
+        {
+          "branchId": "A",
+          "label": "2013面大厂连挂，被迫留校拿事业编",
+          "choiceYear": 2013,
+          "outcomeSummary": "2026年无35岁危机、有早年学区房，手握学生实习审批与毕业签字权",
+          "floorDelta": 30
+        },
+        {
+          "branchId": "B",
+          "label": "当年卷王进二线大厂+2020高位买房",
+          "choiceYear": 2013,
+          "outcomeSummary": "前八年高薪风光，2024被优化叠加房产回撤，反被A线按在地上摩擦",
+          "floorDelta": -10
+        }
+      ],
+      "plainSummary": "你以为骑在你头上卡你实习的大学老师是因为比你强，其实他只是十年前被大厂淘汰后，一脚踩空掉进了今天门焊死了的终身电梯。",
+      "evidenceLevel": "C",
+      "verified": false,
+      "sources": ["[待核实] 2012 vs 2025 双非公办高校计算机学院招聘公告门槛对照"]
+    },
+    {
+      "id": "E22",
+      "code": "high-leverage-housing-peak-2018-2021",
+      "title": "六个钱包+30年按揭高位加杠杆买房（环京/三四线/一线远郊）",
+      "volume": 6,
+      "category": "power_cut_crash",
+      "window": { "openYear": 2018, "narrowYear": 2021, "closeYear": 2022 },
+      "status": "crashed",
+      "startupCapital": {
+        "cnyMin": 500000,
+        "cnyMax": 2000000,
+        "referenceYear": 2020,
+        "annualWageMultipleMin": 8,
+        "annualWageMultipleMax": 25,
+        "note": "掏空两代人储蓄并叠加3倍以上30年商业按揭死多单"
+      },
+      "tickets": {
+        "capital": 5,
+        "education": 0,
+        "guanxi": 0,
+        "crashRisk": 5,
+        "stopLossDifficulty": "non_recourse_impossible"
+      },
+      "attribution": {
+        "alphaSharePct": 0,
+        "betaSharePct": -100,
+        "note": "在主电梯即将断电时全仓加杠杆接盘；且不同于币安合约爆仓仅归零，国内按揭穿仓不免责"
+      },
+      "bifurcations": [
+        {
+          "branchId": "A",
+          "label": "2021摇号没中被迫拿现金存定期/买黄金",
+          "choiceYear": 2021,
+          "outcomeSummary": "保住六个钱包本金，2026年选择权与生活质量完胜上车同龄人",
+          "floorDelta": 25
+        },
+        {
+          "branchId": "B",
+          "label": "2021借钱凑齐首付冲进高点楼盘",
+          "choiceYear": 2021,
+          "outcomeSummary": "价格回撤30%-50%击穿首付，未来25年现金流被月供锁死",
+          "floorDelta": -45
+        }
+      ],
+      "plainSummary": "对比起来，币安开合约还能设5%止损、爆仓只亏保证金；高点背上30年房贷没有平仓键，是最残酷的人生死多单。",
+      "evidenceLevel": "B",
+      "verified": false,
+      "sources": ["[待核实] 国家统计局70城二手住宅销售价格指数（2021–2026）"]
+    }
+  ]
+}

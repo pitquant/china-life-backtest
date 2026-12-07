@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pitquant.dev/schemas/china-life-backtest/elevator.schema.json",
+  "title": "EraElevator",
+  "description": "Single historical or active era elevator record shared by Book, Web, and Game.",
+  "type": "object",
+  "required": [
+    "id",
+    "code",
+    "title",
+    "volume",
+    "category",
+    "window",
+    "status",
+    "startupCapital",
+    "tickets",
+    "attribution",
+    "bifurcations",
+    "plainSummary",
+    "evidenceLevel",
+    "verified"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^E[0-9]{2,3}$" },
+    "code": { "type": "string" },
+    "title": { "type": "string" },
+    "volume": { "type": "integer", "minimum": 1, "maximum": 7 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "birthright",
+        "meritocracy",
+        "lucky_mediocre",
+        "system_ticket",
+        "leverage_cognition",
+        "power_cut_crash",
+        "active_2026"
+      ]
+    },
+    "window": {
+      "type": "object",
+      "required": ["openYear", "narrowYear", "closeYear"],
+      "properties": {
+        "openYear": { "type": "integer" },
+        "narrowYear": { "type": ["integer", "null"] },
+        "closeYear": { "type": ["integer", "null"] }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["closed", "narrowing", "crashed", "open_narrow"]
+    },
+    "startupCapital": {
+      "type": "object",
+      "required": ["cnyMin", "cnyMax", "referenceYear", "annualWageMultipleMin", "annualWageMultipleMax", "note"],
+      "properties": {
+        "cnyMin": { "type": "number" },
+        "cnyMax": { "type": "number" },
+        "referenceYear": { "type": "integer" },
+        "annualWageMultipleMin": { "type": "number" },
+        "annualWageMultipleMax": { "type": "number" },
+        "note": { "type": "string" }
+      }
+    },
+    "tickets": {
+      "type": "object",
+      "required": ["capital", "education", "guanxi", "crashRisk", "stopLossDifficulty"],
+      "properties": {
+        "capital": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "education": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "guanxi": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "crashRisk": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "stopLossDifficulty": {
+          "type": "string",
+          "enum": ["instant", "months", "years", "decade_lock", "non_recourse_impossible"]
+        }
+      }
+    },
+    "attribution": {
+      "type": "object",
+      "required": ["alphaSharePct", "betaSharePct", "note"],
+      "properties": {
+        "alphaSharePct": { "type": "number", "minimum": -100, "maximum": 100 },
+        "betaSharePct": { "type": "number", "minimum": -100, "maximum": 100 },
+        "note": { "type": "string" }
+      }
+    },
+    "bifurcations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["branchId", "label", "choiceYear", "outcomeSummary", "floorDelta"],
+        "properties": {
+          "branchId": { "type": "string" },
+          "label": { "type": "string" },
+          "choiceYear": { "type": "integer" },
+          "outcomeSummary": { "type": "string" },
+          "floorDelta": { "type": "integer" }
+        }
+      }
+    },
+    "plainSummary": { "type": "string" },
+    "evidenceLevel": { "type": "string", "enum": ["A", "B", "C"] },
+    "verified": { "type": "boolean" },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}
